@@ -1,0 +1,237 @@
+{
+  "version": "0.2.0",
+  "dry_run": true,
+  "now": 1795790400,
+  "mode": "heating",
+  "kill_switch": true,
+  "safety_stop": null,
+  "outdoor": {
+    "t": 3.1,
+    "wind_kmh": 11.2,
+    "rh": 72
+  },
+  "persons": [
+    {
+      "id": "parent_a",
+      "name": "부모A",
+      "state": "home"
+    },
+    {
+      "id": "parent_b",
+      "name": "부모B",
+      "state": "away"
+    },
+    {
+      "id": "kid",
+      "name": "아이",
+      "state": "unknown"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "living",
+      "name": "거실",
+      "heating_enabled": true,
+      "cool_mode": "assist",
+      "reading": 22,
+      "fine": 22.6,
+      "humidity": 41,
+      "setpoint": 20,
+      "target": 20,
+      "heater": {
+        "available": true,
+        "mode": "heat",
+        "preset": "none"
+      },
+      "aircon": {
+        "available": true,
+        "mode": "off",
+        "setpoint": 26,
+        "current": 22.8,
+        "target": null,
+        "status": "off_season",
+        "reason": "냉방 시즌이 아니라 에어컨은 건드리지 않아요"
+      },
+      "occupancy": "active",
+      "stage": "awake",
+      "status": "room_warm",
+      "status_text": "방이 따뜻해 그대로",
+      "reason": "방을 쓰는 중이라 20°, 바깥 3°라 보정 없음",
+      "hold_until": null,
+      "bed_est": null,
+      "wake_est": null,
+      "next_change": null,
+      "plan": [],
+      "compare": {
+        "yaml_target": 20,
+        "ours": 20,
+        "away": false,
+        "samples": 312,
+        "agree_pct": 98
+      }
+    },
+    {
+      "id": "bedroom",
+      "name": "침실",
+      "heating_enabled": true,
+      "cool_mode": "assist",
+      "reading": 21,
+      "fine": 23.9,
+      "humidity": 44,
+      "setpoint": 20,
+      "target": 19,
+      "heater": {
+        "available": true,
+        "mode": "heat",
+        "preset": "none"
+      },
+      "aircon": {
+        "available": true,
+        "mode": "off",
+        "setpoint": 27,
+        "current": 23.9,
+        "target": null,
+        "status": "off_season",
+        "reason": "냉방 시즌이 아니라 에어컨은 건드리지 않아요"
+      },
+      "occupancy": "asleep",
+      "stage": "early",
+      "status": "waiting",
+      "status_text": "곧 조정",
+      "reason": "잠든 직후라 19°, 바깥 3°라 보정 없음",
+      "hold_until": null,
+      "bed_est": "23:35",
+      "wake_est": "06:40",
+      "next_change": {
+        "ts": 1795791600,
+        "to": 19,
+        "why": "잠든 직후",
+        "setpoint": 19
+      },
+      "plan": [
+        {
+          "ts": 1795791600,
+          "target": 19,
+          "setpoint": 19,
+          "label": "잠든 직후"
+        },
+        {
+          "ts": 1795813800.0,
+          "target": 20,
+          "setpoint": 20,
+          "label": "일어날 준비"
+        }
+      ],
+      "compare": {
+        "yaml_target": 19,
+        "ours": 19,
+        "away": false,
+        "samples": 312,
+        "agree_pct": 95
+      }
+    },
+    {
+      "id": "kids_room",
+      "name": "아이방",
+      "heating_enabled": true,
+      "cool_mode": null,
+      "reading": 20,
+      "fine": null,
+      "humidity": null,
+      "setpoint": 21,
+      "target": 20,
+      "heater": {
+        "available": true,
+        "mode": "heat",
+        "preset": "none"
+      },
+      "aircon": null,
+      "occupancy": "idle",
+      "stage": "awake",
+      "status": "manual_hold",
+      "status_text": "직접 바꾼 설정 유지",
+      "reason": "집에 있지만 방이 조용해서 20°, 바깥 3°라 보정 없음",
+      "hold_until": 1795795200,
+      "bed_est": "22:10",
+      "wake_est": "07:05",
+      "next_change": {
+        "ts": 1795795800,
+        "to": 20,
+        "why": "잠든 직후",
+        "setpoint": 20
+      },
+      "plan": [
+        {
+          "ts": 1795795800,
+          "target": 20,
+          "setpoint": 20,
+          "label": "직접 바꾼 설정 끝 · 잠든 직후"
+        },
+        {
+          "ts": 1795815600,
+          "target": 21,
+          "setpoint": 21,
+          "label": "일어날 준비"
+        }
+      ],
+      "compare": {
+        "yaml_target": 20,
+        "ours": 20,
+        "away": false,
+        "samples": 312,
+        "agree_pct": 91
+      }
+    },
+    {
+      "id": "study",
+      "name": "손님방 겸 작은 서재",
+      "heating_enabled": false,
+      "cool_mode": null,
+      "reading": 24,
+      "fine": null,
+      "humidity": null,
+      "setpoint": 10,
+      "target": null,
+      "heater": {
+        "available": true,
+        "mode": "heat",
+        "preset": "away"
+      },
+      "aircon": null,
+      "occupancy": "absent",
+      "stage": "awake",
+      "status": "away",
+      "status_text": "외출 모드",
+      "reason": "월패드가 외출 모드라 그대로 둬요 (평소라면 20°)",
+      "hold_until": 1795804800,
+      "bed_est": null,
+      "wake_est": null,
+      "next_change": null,
+      "plan": [],
+      "compare": {
+        "yaml_target": 10,
+        "ours": null,
+        "away": true,
+        "samples": 0,
+        "agree_pct": null
+      }
+    }
+  ],
+  "last_change": {
+    "ts": 1795787400,
+    "text": "11-27 22:50 아이방 20→21 수동"
+  },
+  "queue": {
+    "pending": 0,
+    "sent_last_hour": 0
+  },
+  "refit": {
+    "last": 1793544000,
+    "next": 1796218800,
+    "running": false
+  },
+  "connection": {
+    "ha": true,
+    "mqtt": true
+  }
+}

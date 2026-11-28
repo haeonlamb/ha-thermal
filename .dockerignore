@@ -1,0 +1,10 @@
+target
+web/node_modules
+web/.vite
+.git
+**/*.db
+data
+out
+report
+.env
+private/

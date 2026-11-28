@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc c103292c97cc029b1f7a115ec03ae2880152ab85fc16ccc584418bf47df07a41 # shrinks to start_h = 6, heating_season = true, script = [(31, HeaterSetpoint { room: 0, sp: 22, known_person: false })]

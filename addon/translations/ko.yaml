@@ -1,0 +1,9 @@
+configuration:
+  dry_run:
+    name: 관찰 모드 (명령 보내지 않음)
+    description: 켜면 추천만 계산하고 기록해요. 보일러·에어컨은 건드리지 않아요. 기존 자동화와 나란히 비교할 때 쓰세요.
+  refit_enabled:
+    name: 매달 다시 학습
+    description: 매달 Home Assistant 기록으로 열모델을 다시 맞추고, 예측이 더 정확해질 때만 새 모델을 써요.
+  log_level:
+    name: 로그 수준

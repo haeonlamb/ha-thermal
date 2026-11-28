@@ -1,0 +1,46 @@
+[workspace]
+resolver = "3"
+members = ["crates/core", "crates/sim", "crates/cli", "crates/service"]
+default-members = ["crates/core", "crates/sim", "crates/cli", "crates/service"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.85"
+repository = "https://github.com/haeonlamb/ha-thermal"
+publish = false
+
+[workspace.dependencies]
+anyhow = "=1.0.104"
+clap = { version = "=4.6.7", features = ["derive"] }
+rayon = "=1.12.0"
+rusqlite = { version = "=0.43.0", features = ["bundled"] }
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.154"
+serde_norway = "=0.9.42"
+tokio = { version = "=1.54.1", features = ["rt-multi-thread", "macros", "time", "sync", "net", "signal", "io-util", "fs"] }
+tokio-tungstenite = { version = "=0.30.0", default-features = false, features = ["connect", "handshake"] }
+futures-util = { version = "=0.3.34", default-features = false, features = ["sink", "std"] }
+axum = { version = "=0.8.9", default-features = false, features = ["http1", "json", "tokio", "query"] }
+rumqttc = { version = "=0.25.1", default-features = false }
+tracing = "=0.1.44"
+tracing-subscriber = { version = "=0.3.23", default-features = false, features = ["fmt", "env-filter", "ansi"] }
+libc = "0.2"
+thiserror = "=2.0.21"
+proptest = { version = "=1.12.0", default-features = false, features = ["std"] }
+tower = { version = "=0.5.3", default-features = false, features = ["util"] }
+
+ha-thermal-core = { path = "crates/core" }
+ha-thermal-sim = { path = "crates/sim" }
+
+[profile.release]
+opt-level = 3
+debug = false
+codegen-units = 4
+lto = "thin"
+# a panicking task must not leave a half-alive service: abort, the Supervisor restarts the add-on
+panic = "abort"
+
+[profile.test]
+opt-level = 2

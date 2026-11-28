@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 23e4f554cf6151c7f68a6738dd53af5a30fa72f7cc1d2a5c5b212bf4165aee54 # shrinks to c = Case { winter: true, mild: false, start_h: 5, script: [(30, ClockJump { secs: -632 })] }
+cc 526b6415959ab926aec496d65412de45d2e1bfc59b190873c590ba2c01a69683 # shrinks to c = Case { winter: true, mild: false, start_h: 8, script: [(0, HeaterSetpoint { room: 0, sp: 23, app: false })] }

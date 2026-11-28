@@ -1,0 +1,20 @@
+[package]
+name = "ha-thermal-core"
+description = "Thermal model, controller policy, presence/sleep learners, season logic and command guards shared by the simulator and the Home Assistant service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "ha_thermal_core"
+
+[dependencies]
+anyhow.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_norway.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

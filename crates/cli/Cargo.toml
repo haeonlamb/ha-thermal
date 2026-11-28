@@ -1,0 +1,21 @@
+[package]
+name = "ha-thermal"
+description = "Analysis CLI: extract, fit, events, capacity, simulate, optimize, report, relearn (recorder snapshot, read-only)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ha-thermal"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+rayon.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ha-thermal-core.workspace = true
+ha-thermal-sim.workspace = true

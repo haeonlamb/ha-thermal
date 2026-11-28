@@ -1,0 +1,39 @@
+# Home Assistant local add-on manifest. Copy this folder to /local_apps/ha_thermal/ on the
+# Home Assistant host (see DEPLOY.md). The image is built by GitHub Actions; never on the host.
+name: 스마트 난방 (ha-thermal)
+version: "0.2.0"
+slug: ha_thermal
+description: 온돌 난방·에어컨 냉방을 가족의 생활에 맞춰 조용히 조절 (시뮬레이터로 검증된 정책, 단일 명령 큐)
+url: https://github.com/haeonlamb/ha-thermal
+arch:
+  - aarch64
+image: ghcr.io/haeonlamb/ha-thermal
+startup: application
+boot: auto
+init: false
+# Core WebSocket API (states, history, service calls). The MQTT broker settings come from the
+# Supervisor's /services/mqtt, which every add-on that declares the service may read, so no
+# hassio_api / hassio_role is requested.
+homeassistant_api: true
+services:
+  - mqtt:need
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:home-thermometer
+panel_title: 스마트 난방
+panel_admin: true
+map:
+  # /addon_configs/local_ha_thermal on the host = /config inside: config.yaml, models.json,
+  # params.json, ... The service only reads it; its own state lives in /data.
+  - type: addon_config
+    read_only: true
+# liveness probe for the Supervisor watchdog (restarts the add-on when it stops answering)
+watchdog: http://[HOST]:[PORT:8099]/healthz
+options:
+  dry_run: true
+  refit_enabled: true
+  log_level: info
+schema:
+  dry_run: bool
+  refit_enabled: bool
+  log_level: list(trace|debug|info|warn|error)

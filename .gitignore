@@ -1,0 +1,17 @@
+/target
+web/node_modules/
+web/.vite/
+# personal / household artefacts never belong in this repository
+/data/
+/out/
+/report/
+*.db
+*.db-*
+*.sqlite
+/private/
+golden*.json
+.env
+.claude/settings.local.json
+
+# build output (rebuilt by build.rs / Docker / CI)
+web/dist/

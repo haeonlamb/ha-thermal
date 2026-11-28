@@ -1,0 +1,41 @@
+[package]
+name = "ha-thermal-service"
+description = "Home Assistant add-on service: runs the ha-thermal policy against live states (WebSocket API), one paced command queue, MQTT discovery, ingress web UI, monthly self-refit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+build = "build.rs"
+
+[[bin]]
+name = "ha-thermal-service"
+path = "src/main.rs"
+
+[lib]
+name = "ha_thermal_service"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap = { workspace = true, features = ["env"] }
+serde.workspace = true
+serde_json.workspace = true
+serde_norway.workspace = true
+rayon.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+axum.workspace = true
+rumqttc.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+libc.workspace = true
+thiserror.workspace = true
+ha-thermal-core.workspace = true
+ha-thermal-sim.workspace = true
+
+[dev-dependencies]
+rusqlite.workspace = true
+proptest.workspace = true
+tower.workspace = true
+tokio = { workspace = true, features = ["test-util"] }

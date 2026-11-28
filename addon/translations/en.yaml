@@ -1,0 +1,9 @@
+configuration:
+  dry_run:
+    name: Observe mode (send no commands)
+    description: Compute and log recommendations only; never call device services. Use it to compare with the previous automation before cutting over.
+  refit_enabled:
+    name: Monthly self-refit
+    description: Re-fit the thermal model from the recorder every month; new parameters are used only if the hold-out error improves.
+  log_level:
+    name: Log level

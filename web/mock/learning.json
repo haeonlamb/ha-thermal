@@ -1,0 +1,308 @@
+{
+  "sleep": [
+    {
+      "room": "bedroom",
+      "name": "침실",
+      "person": "부모A",
+      "onset": {
+        "weekday": {
+          "est": "23:35",
+          "n": 7,
+          "learned": true,
+          "values": [
+            23.54,
+            23.73,
+            23.54,
+            23.52,
+            23.37,
+            23.55,
+            23.88
+          ]
+        },
+        "weekend": {
+          "est": "00:05",
+          "n": 2,
+          "learned": false,
+          "values": [
+            24.23,
+            24.41
+          ]
+        }
+      },
+      "wake": {
+        "weekday": {
+          "est": "06:40",
+          "n": 7,
+          "learned": true,
+          "values": [
+            6.77,
+            6.82,
+            6.76,
+            6.2,
+            6.96,
+            6.85,
+            6.85
+          ]
+        },
+        "weekend": {
+          "est": "07:20",
+          "n": 2,
+          "learned": false,
+          "values": [
+            6.72,
+            6.7
+          ]
+        }
+      },
+      "events": [
+        {
+          "ts": 1795183944,
+          "kind": "onset",
+          "value": 23.54
+        },
+        {
+          "ts": 1795209252,
+          "kind": "wake",
+          "value": 6.77
+        },
+        {
+          "ts": 1795271028,
+          "kind": "onset",
+          "value": 23.73
+        },
+        {
+          "ts": 1795295832,
+          "kind": "wake",
+          "value": 6.82
+        },
+        {
+          "ts": 1795356744,
+          "kind": "onset",
+          "value": 23.54
+        },
+        {
+          "ts": 1795382016,
+          "kind": "wake",
+          "value": 6.76
+        },
+        {
+          "ts": 1795443072,
+          "kind": "onset",
+          "value": 23.52
+        },
+        {
+          "ts": 1795466400,
+          "kind": "wake",
+          "value": 6.2
+        },
+        {
+          "ts": 1795528932,
+          "kind": "onset",
+          "value": 23.37
+        },
+        {
+          "ts": 1795555536,
+          "kind": "wake",
+          "value": 6.96
+        },
+        {
+          "ts": 1795615980,
+          "kind": "onset",
+          "value": 23.55
+        },
+        {
+          "ts": 1795641540,
+          "kind": "wake",
+          "value": 6.85
+        },
+        {
+          "ts": 1795703568,
+          "kind": "onset",
+          "value": 23.88
+        },
+        {
+          "ts": 1795727940,
+          "kind": "wake",
+          "value": 6.85
+        }
+      ]
+    },
+    {
+      "room": "kids_room",
+      "name": "아이방",
+      "person": "아이",
+      "onset": {
+        "weekday": {
+          "est": "22:10",
+          "n": 6,
+          "learned": true,
+          "values": [
+            22.02,
+            22.11,
+            22.26,
+            22.19,
+            22.3,
+            22.07,
+            25.4
+          ]
+        },
+        "weekend": null
+      },
+      "wake": {
+        "weekday": {
+          "est": "07:05",
+          "n": 5,
+          "learned": true,
+          "values": [
+            7.1,
+            7.11,
+            6.95,
+            7.31,
+            7.13
+          ]
+        },
+        "weekend": {
+          "est": "08:00",
+          "n": 0,
+          "learned": false,
+          "values": []
+        }
+      },
+      "events": [
+        {
+          "ts": 1795351272,
+          "kind": "onset",
+          "value": 22.02
+        },
+        {
+          "ts": 1795383240,
+          "kind": "wake",
+          "value": 7.1
+        },
+        {
+          "ts": 1795437996,
+          "kind": "onset",
+          "value": 22.11
+        },
+        {
+          "ts": 1795469676,
+          "kind": "wake",
+          "value": 7.11
+        },
+        {
+          "ts": 1795524936,
+          "kind": "onset",
+          "value": 22.26
+        },
+        {
+          "ts": 1795555500,
+          "kind": "wake",
+          "value": 6.95
+        },
+        {
+          "ts": 1795611084,
+          "kind": "onset",
+          "value": 22.19
+        },
+        {
+          "ts": 1795643196,
+          "kind": "wake",
+          "value": 7.31
+        },
+        {
+          "ts": 1795697880,
+          "kind": "onset",
+          "value": 22.3
+        },
+        {
+          "ts": 1795728948,
+          "kind": "wake",
+          "value": 7.13
+        },
+        {
+          "ts": 1795621200,
+          "kind": "retract",
+          "value": 25.0
+        }
+      ]
+    }
+  ],
+  "arrival": [
+    {
+      "person": "parent_a",
+      "name": "부모A",
+      "weekday": {
+        "median": 19.2,
+        "p20": 18.6,
+        "p80": 19.8,
+        "n": 9,
+        "values": [
+          19.8,
+          18.89,
+          18.83,
+          19.03,
+          19.15,
+          19.52,
+          19.32,
+          18.98,
+          18.72
+        ]
+      },
+      "weekend": null
+    },
+    {
+      "person": "parent_b",
+      "name": "부모B",
+      "weekday": {
+        "median": 19.5,
+        "p20": 18.9,
+        "p80": 20.4,
+        "n": 8,
+        "values": [
+          19.19,
+          20.23,
+          19.02,
+          19.65,
+          19.76,
+          18.61,
+          19.53,
+          20.28
+        ]
+      },
+      "weekend": {
+        "median": 17.0,
+        "p20": 15.8,
+        "p80": 17.9,
+        "n": 3,
+        "values": [
+          15.19,
+          16.71,
+          16.9
+        ]
+      }
+    },
+    {
+      "person": "kid",
+      "name": "아이",
+      "weekday": {
+        "median": 16.4,
+        "p20": 16.0,
+        "p80": 17.1,
+        "n": 10,
+        "values": [
+          16.07,
+          16.6,
+          16.38,
+          15.81,
+          16.73,
+          16.67,
+          16.78,
+          16.98,
+          16.54,
+          16.45
+        ]
+      },
+      "weekend": null
+    }
+  ]
+}

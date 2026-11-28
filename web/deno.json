@@ -1,0 +1,52 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "deno check src/main.tsx vite.config.ts mock/server.ts scripts/screenshots.ts scripts/contrast.ts",
+    "lint": "deno lint",
+    "lint:a11y": "eslint --max-warnings 0 src",
+    "fmt:check": "deno fmt --check",
+    "contrast": "deno run --allow-read scripts/contrast.ts",
+    "check": "deno task fmt:check && deno task lint && deno task lint:a11y && deno task typecheck && deno task contrast && deno task build"
+  },
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext",
+      "deno.ns"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "lint": {
+    "rules": {
+      "tags": [
+        "recommended",
+        "jsx",
+        "react"
+      ]
+    },
+    "exclude": [
+      "dist/",
+      "node_modules/"
+    ]
+  },
+  "fmt": {
+    "lineWidth": 120,
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": false,
+    "exclude": [
+      "dist/",
+      "node_modules/",
+      "deno.lock"
+    ]
+  }
+}

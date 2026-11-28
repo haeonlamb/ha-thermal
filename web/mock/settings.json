@@ -1,0 +1,244 @@
+{
+  "safe_bounds": {
+    "heating": [
+      16,
+      25
+    ],
+    "cooling": [
+      22,
+      30
+    ]
+  },
+  "heating": {
+    "rooms": [
+      {
+        "room": "living",
+        "name": "거실",
+        "enabled": true,
+        "awake": 20,
+        "idle": 20,
+        "deep": 20,
+        "band": [
+          19,
+          22
+        ],
+        "sleep_band": null,
+        "sleep_room": false
+      },
+      {
+        "room": "bedroom",
+        "name": "침실",
+        "enabled": true,
+        "awake": 20,
+        "idle": 20,
+        "deep": 19,
+        "band": [
+          19,
+          22
+        ],
+        "sleep_band": [
+          17,
+          19
+        ],
+        "sleep_room": true
+      },
+      {
+        "room": "kids_room",
+        "name": "아이방",
+        "enabled": true,
+        "awake": 21,
+        "idle": 20,
+        "deep": 20,
+        "band": [
+          20,
+          22
+        ],
+        "sleep_band": [
+          18,
+          20
+        ],
+        "sleep_room": true
+      },
+      {
+        "room": "study",
+        "name": "손님방 겸 작은 서재",
+        "enabled": false,
+        "awake": 21,
+        "idle": 20,
+        "deep": 20,
+        "band": [
+          20,
+          22
+        ],
+        "sleep_band": null,
+        "sleep_room": false
+      }
+    ]
+  },
+  "cooling": {
+    "rooms": [
+      {
+        "room": "living",
+        "name": "거실",
+        "mode": "assist",
+        "tradeoff": {
+          "off": {
+            "dcost_month": 0,
+            "comfort": 1.4,
+            "noticeable": 0,
+            "variant": "끔 (가족이 쓰는 그대로)",
+            "detail": ""
+          },
+          "assist": {
+            "dcost_month": -2600,
+            "comfort": 1.3,
+            "noticeable": 0,
+            "variant": "보조: 잘 때 2° 높게, 일어나기 전 되돌림 · 습하면 제습",
+            "detail": "잘 때 2° 높게, 일어나기 전 되돌림 · 습하면 제습"
+          },
+          "auto": {
+            "dcost_month": -200,
+            "comfort": 0.8,
+            "noticeable": 1,
+            "variant": "자동: 빈 방은 60분 뒤 끔 · 잘 때 2° 높게, 일어나기 전 되돌림",
+            "detail": "빈 방은 60분 뒤 끔 · 잘 때 2° 높게, 일어나기 전 되돌림"
+          }
+        }
+      },
+      {
+        "room": "bedroom",
+        "name": "침실",
+        "mode": "assist",
+        "tradeoff": {
+          "off": {
+            "dcost_month": 0,
+            "comfort": 2.2,
+            "noticeable": 0,
+            "variant": "끔 (가족이 쓰는 그대로)",
+            "detail": ""
+          },
+          "assist": {
+            "dcost_month": -2900,
+            "comfort": 1.7,
+            "noticeable": 0,
+            "variant": "보조: 잘 때 2° 높게, 일어나기 전 되돌림 · 습하면 제습",
+            "detail": "잘 때 2° 높게, 일어나기 전 되돌림 · 습하면 제습"
+          },
+          "auto": {
+            "dcost_month": -1200,
+            "comfort": 1.0,
+            "noticeable": 1,
+            "variant": "자동: 빈 방은 60분 뒤 끔 · 잘 때 2° 높게, 일어나기 전 되돌림",
+            "detail": "빈 방은 60분 뒤 끔 · 잘 때 2° 높게, 일어나기 전 되돌림"
+          }
+        }
+      },
+      {
+        "room": "kids_room",
+        "name": "아이방",
+        "mode": "off",
+        "tradeoff": null
+      }
+    ],
+    "sleep_offset_early": 1,
+    "sleep_offset_deep": 2,
+    "precool": false,
+    "off_after_empty_min": 30
+  },
+  "tariff": {
+    "values": {
+      "name": "주택용 저압 (누진 3단계)",
+      "tier1_kwh": 200,
+      "tier2_kwh": 400,
+      "summer_tier1_kwh": 300,
+      "summer_tier2_kwh": 450,
+      "base_low": 910,
+      "base_mid": 1600,
+      "base_high": 7300,
+      "rate_low": 120.0,
+      "rate_mid": 214.6,
+      "rate_high": 307.3,
+      "climate_rate": 9.0,
+      "fuel_adj_rate": 5.0,
+      "vat": 0.1,
+      "fund": 0.027,
+      "standby_w": 10,
+      "untracked_kwh_month": 180,
+      "summer_months": [
+        7,
+        8
+      ]
+    },
+    "labels": {
+      "name": "요금제",
+      "tier1_kwh": "1단계 상한 (기타월, kWh)",
+      "tier2_kwh": "2단계 상한 (기타월, kWh)",
+      "summer_tier1_kwh": "1단계 상한 (7–8월, kWh)",
+      "summer_tier2_kwh": "2단계 상한 (7–8월, kWh)",
+      "base_low": "기본요금 1단계 (원)",
+      "base_mid": "기본요금 2단계 (원)",
+      "base_high": "기본요금 3단계 (원)",
+      "rate_low": "전력량요금 1단계 (원/kWh)",
+      "rate_mid": "전력량요금 2단계 (원/kWh)",
+      "rate_high": "전력량요금 3단계 (원/kWh)",
+      "climate_rate": "기후환경요금 (원/kWh)",
+      "fuel_adj_rate": "연료비조정요금 (원/kWh)",
+      "vat": "부가가치세율",
+      "fund": "전력산업기반기금 요율",
+      "standby_w": "실외기 대기전력 (W, 가정)",
+      "untracked_kwh_month": "미계측 월 전력 (kWh)",
+      "summer_months": "하계 월"
+    },
+    "presets": {
+      "low": {
+        "name": "주택용 저압 (누진 3단계)",
+        "tier1_kwh": 200,
+        "tier2_kwh": 400,
+        "summer_tier1_kwh": 300,
+        "summer_tier2_kwh": 450,
+        "base_low": 910,
+        "base_mid": 1600,
+        "base_high": 7300,
+        "rate_low": 120.0,
+        "rate_mid": 214.6,
+        "rate_high": 307.3,
+        "climate_rate": 9.0,
+        "fuel_adj_rate": 5.0,
+        "vat": 0.1,
+        "fund": 0.027,
+        "standby_w": 10,
+        "untracked_kwh_month": 180,
+        "summer_months": [
+          7,
+          8
+        ]
+      },
+      "high": {
+        "name": "주택용 고압 (누진 3단계)",
+        "tier1_kwh": 200,
+        "tier2_kwh": 400,
+        "summer_tier1_kwh": 300,
+        "summer_tier2_kwh": 450,
+        "base_low": 730,
+        "base_mid": 1260,
+        "base_high": 6060,
+        "rate_low": 105.0,
+        "rate_mid": 174.0,
+        "rate_high": 242.3,
+        "climate_rate": 9.0,
+        "fuel_adj_rate": 5.0,
+        "vat": 0.1,
+        "fund": 0.027,
+        "standby_w": 10,
+        "untracked_kwh_month": 180,
+        "summer_months": [
+          7,
+          8
+        ]
+      }
+    },
+    "voltage": "low",
+    "note": "아파트·주택은 대부분 저압(종합계약·호별계약)이에요. 관리비 고지서에 고압(단일계약)으로 나오면 고압을 고르세요. 연료비조정요금은 분기마다 바뀌어요(한국전력 전기요금표).",
+    "source": "예시 요금표 (한국전력 주택용 요금표 형식)"
+  }
+}

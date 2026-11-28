@@ -1,0 +1,5 @@
+# Same toolchain as the image build (Dockerfile: rust:1.99-alpine3.22) and CI.
+[toolchain]
+channel = "1.99"
+components = ["clippy", "rustfmt"]
+profile = "minimal"

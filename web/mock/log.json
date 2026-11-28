@@ -1,0 +1,90 @@
+[
+  {
+    "ts": 1795790100,
+    "kind": "decision",
+    "room": "bedroom",
+    "text": "침실 목표 20→19°C (수면: 잠든 직후)"
+  },
+  {
+    "ts": 1795787400,
+    "kind": "manual",
+    "room": "kids_room",
+    "text": "아이방 수동 변경 20→21°C (사람, 월패드) → 2시간 유지, 선호 +1"
+  },
+  {
+    "ts": 1795779600,
+    "kind": "command",
+    "room": "living",
+    "text": "거실 21→20°C (활동, 목표 20°C)",
+    "ok": true
+  },
+  {
+    "ts": 1795779620,
+    "kind": "verify",
+    "room": "living",
+    "text": "거실 설정 20°C 반영 확인 (6초)",
+    "ok": true
+  },
+  {
+    "ts": 1795779560,
+    "kind": "guard",
+    "room": "kids_room",
+    "text": "아이방 21°C 명령 보류: 방이 이미 따뜻함 (23° > 22°+1)"
+  },
+  {
+    "ts": 1795772400,
+    "kind": "learn",
+    "room": null,
+    "text": "부모B 귀가 18:40"
+  },
+  {
+    "ts": 1795765200,
+    "kind": "learn",
+    "room": "bedroom",
+    "text": "침실 기상 06:42 기록 (평일)"
+  },
+  {
+    "ts": 1795729200,
+    "kind": "learn",
+    "room": "bedroom",
+    "text": "침실 수면 시작 23:31 기록 (평일 밤)"
+  },
+  {
+    "ts": 1795722000,
+    "kind": "command",
+    "room": "study",
+    "text": "손님방 겸 작은 서재 외출 모드 해제 명령 보류: 사람이 설정한 외출은 존중"
+  },
+  {
+    "ts": 1795718400,
+    "kind": "command",
+    "room": "bedroom",
+    "text": "침실 20→19°C (수면)",
+    "ok": false
+  },
+  {
+    "ts": 1795718420,
+    "kind": "verify",
+    "room": "bedroom",
+    "text": "침실 19°C 미반영 → 재시도 없이 60분 보류",
+    "ok": false
+  },
+  {
+    "ts": 1795696800,
+    "kind": "system",
+    "room": null,
+    "text": "서비스 시작 (관찰 모드, 버전 0.2.0)"
+  },
+  {
+    "ts": 1793544000,
+    "kind": "refit",
+    "room": null,
+    "text": "월간 재학습: 거실 새 모델 채택(검증 오차 0.66→0.63°), 침실 기존 유지, 조절 규칙 다시 맞춤"
+  },
+  {
+    "ts": 1792334400,
+    "kind": "season",
+    "room": null,
+    "text": "난방 시즌 시작 (10/15, 외기 24시간 평균 14.2°C)"
+  }
+]
